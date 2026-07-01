@@ -1,30 +1,21 @@
 # Hava Durumu Sorgulama
 
-Terminalden çalışan basit bir Python uygulaması. Girilen şehir adına göre
-[Open-Meteo](https://open-meteo.com/) API'sinden güncel sıcaklık, nem ve
-rüzgar hızı bilgisini getirir. API key gerektirmez.
+Şehir ismi giriyorsun, o şehrin anlık sıcaklık, nem ve rüzgar bilgisini gösteriyor. Python ile yazdım, Open-Meteo API'sini kullanıyor (ücretsiz, üyelik falan gerektirmiyor).
 
-## Neden bu proje?
+Bunu MIS (Yönetim Bilişim Sistemleri) öğrencisi olarak, TÜBİTAK 2209-A kapsamında yürüttüğüm Hava & Trafik projesine hazırlık amacıyla yazdım. API ile veri çekmeyi ve Python'da temel proje yapısını öğrenmek için küçük bir başlangıç oldu.
 
-TÜBİTAK 2209-A kapsamında yürüttüğüm Hava & Trafik Web Uygulaması
-projesinin ilk küçük adımı olarak, hava durumu verisini bir API'den nasıl
-çekip işleyeceğimi öğrenmek için yazdım.
+## Nasıl çalıştırılır
 
-## Kurulum
-
-```bash
-git clone https://github.com/KULLANICI_ADIN/hava-durumu.git
-cd hava-durumu
-pip install -r requirements.txt
 ```
-
-## Kullanım
-
-```bash
+git clone https://github.com/furkanisli/hava_durumu.git
+cd hava_durumu
+pip install -r requirements.txt
 python hava.py
 ```
 
-Örnek çıktı:
+Çalıştırınca şehir ismini soruyor, yazıp Enter'a basman yeterli. Çıkmak için q yazabilirsin.
+
+## Örnek
 
 ```
 Şehir adı gir: Istanbul
@@ -38,16 +29,18 @@ python hava.py
 ===================================
 ```
 
-Çıkmak için `q` yazman yeterli.
-
-## Kullanılan Teknolojiler
+## Kullandığım şeyler
 
 - Python 3
-- [requests](https://pypi.org/project/requests/) kütüphanesi
-- [Open-Meteo API](https://open-meteo.com/) (geocoding + forecast)
+- requests kütüphanesi
+- Open-Meteo API (geocoding ve forecast kısımları)
 
-## Geliştirme Fikirleri
+## Eklemeyi düşündüklerim
 
-- 5 günlük tahmin ekleme
-- Şehir geçmişini kaydetme
-- Basit bir web arayüzü (Flask) ekleme
+- Haftalık tahmin
+- Son aranan şehirleri hatırlama
+- Belki ileride basit bir arayüz (Flask ile)
+
+---
+
+Not: Bu proje TÜBİTAK araştırma projemle bağlantılı bir başlangıç niteliğinde, ilerleyen zamanlarda üzerine ekleme yapmayı planlıyorum.
